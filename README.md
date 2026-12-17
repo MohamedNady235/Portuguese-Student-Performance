@@ -138,6 +138,32 @@ Logistic Regression achieved the strongest overall results in the reported evalu
 
 **The model should support human decisions and academic assistance, not replace educators or determine students' futures.**
 
+
+## 📊 Project Presentation
+
+Explore the complete project presentation:
+
+- [Download PowerPoint Presentation](presentation/Portuguese_Student_Performance_Presentation.pptx)
+- [View PDF Presentation](presentation/Portuguese_Student_Performance_Presentation.pdf)
+
+## 📈 Key Results
+
+- Best CV Macro F1: Logistic Regression (0.606)
+- Best Test ROC-AUC: Logistic Regression (0.841)
+- Fail Class Recall: 0.83
+- Models Compared: Logistic Regression, Decision Tree, Random Forest, KNN, and Dummy Classifier.
+
+## 🛠️ Technologies
+
+Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn | Jupyter Notebook
+
+## 👨‍💻 Author
+
+Mohamed Nady Mousa
+
+GitHub: [MohamedNady235](https://github.com/MohamedNady235)
+
+
 ---
 
 **Project:** Portuguese Student Performance Prediction  
