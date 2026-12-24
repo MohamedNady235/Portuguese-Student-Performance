@@ -109,7 +109,6 @@ These findings represent statistical associations, not causal relationships.
 - NumPy
 - Scikit-learn
 - Matplotlib
-- Seaborn
 - Jupyter Notebook
 - Git & GitHub
 
@@ -155,7 +154,7 @@ Explore the complete project presentation:
 
 ## 🛠️ Technologies
 
-Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn | Jupyter Notebook
+Python | Pandas | NumPy | Scikit-learn | Matplotlib | Jupyter Notebook
 
 ## 👨‍💻 Author
 
