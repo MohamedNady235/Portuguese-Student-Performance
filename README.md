@@ -73,6 +73,8 @@ The models were compared using 5-Fold Cross-Validation Macro F1-score.
 | Dummy Classifier | 0.479 |
 | Random Forest | 0.479 |
 
+These figures come from the evaluation notebook (5-fold stratified cross-validation, shuffled, `random_state=42`). The mining script uses unshuffled folds, so it reports slightly different CV values: Logistic Regression 0.613, Decision Tree 0.525, Random Forest 0.507, KNN 0.502 (see `results.txt` and `model_comparison.csv`). The test-set results are identical in both runs, and the ranking of the best model does not change.
+
 ### Best Performing Model: Logistic Regression
 
 Test performance:
@@ -147,7 +149,7 @@ Explore the complete project presentation:
 
 ## 📈 Key Results
 
-- Best CV Macro F1: Logistic Regression (0.606)
+- Best CV Macro F1: Logistic Regression (0.606 with shuffled folds; 0.613 in the mining script's unshuffled run)
 - Best Test ROC-AUC: Logistic Regression (0.841)
 - Fail Class Recall: 0.83
 - Models Compared: Logistic Regression, Decision Tree, Random Forest, KNN, and Dummy Classifier.
